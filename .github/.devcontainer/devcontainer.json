@@ -1,6 +1,6 @@
 {
-  "name": "ai-new-workflow-app-template-build",
-  "image": "ghcr.io/intel-agency/ai-new-workflow-app-template:main-latest",
+  "name": "job-command-center-bravo76-a-build",
+  "image": "ghcr.io/intel-agency/job-command-center-bravo76-a:main-latest",
   "containerEnv": {
     "DOTNET_ROOT": "/usr/share/dotnet"
   },
